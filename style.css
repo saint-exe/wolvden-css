@@ -1,0 +1,58 @@
+/* === BACKGROUND === */
+body {
+    background: url("https://i.imgur.com/8QZ7Z9p.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #d0c6c6;
+    font-family: "Georgia", serif;
+}
+
+/* === MAIN CONTAINERS === */
+.container, .boxcontainer {
+    background-color: rgba(10, 10, 10, 0.85);
+    border: 1px solid #3b0a0a;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(120, 0, 0, 0.5);
+}
+
+/* === HEADINGS === */
+h1, h2, h3 {
+    color: crimson;
+    text-shadow: 0 0 5px black;
+}
+
+/* === LINKS === */
+a {
+    color: #b3003b;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff1a4d;
+    text-shadow: 0 0 5px #ff1a4d;
+}
+
+/* === SIDEBAR / PANELS === */
+.panel, .left, .right {
+    background-color: rgba(20, 0, 0, 0.8);
+    border: 1px solid #400000;
+}
+
+/* === BUTTONS === */
+button, .button {
+    background: linear-gradient(145deg, #1a0000, #400000);
+    color: #eee;
+    border: 1px solid #660000;
+}
+
+/* === SCROLLBAR (optional, works in some browsers) === */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #5c0000;
+}
